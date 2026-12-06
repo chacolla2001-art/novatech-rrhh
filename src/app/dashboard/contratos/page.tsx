@@ -16,7 +16,7 @@ export default async function ContratosPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineClipboardDocumentCheck className="h-7 w-7 text-violet-600" /> Contratos</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineClipboardDocumentCheck className="h-7 w-7 text-brand-600" /> Contratos</h1>
           <p className="text-muted-foreground">Gestión de contratos laborales</p>
         </div>
         <Button><HiOutlinePlus className="h-4 w-4 mr-2" /> Nuevo Contrato</Button>

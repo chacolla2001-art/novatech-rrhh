@@ -26,14 +26,14 @@ export default async function GastosPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineBanknotes className="h-7 w-7 text-violet-600" /> Reembolsos y Gastos</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineBanknotes className="h-7 w-7 text-brand-600" /> Reembolsos y Gastos</h1>
           <p className="text-muted-foreground">Gestión de gastos y reembolsos del personal</p>
         </div>
         <Button><HiOutlinePlus className="h-4 w-4 mr-2" /> Nuevo Gasto</Button>
       </div>
 
       <div className="grid grid-cols-3 gap-4">
-        <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Total Gastos</p><p className="text-xl font-bold text-violet-600">{formatCurrency(totals.total)}</p></CardContent></Card>
+        <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Total Gastos</p><p className="text-xl font-bold text-brand-600">{formatCurrency(totals.total)}</p></CardContent></Card>
         <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Pendientes</p><p className="text-xl font-bold text-yellow-600">{formatCurrency(totals.pending)}</p></CardContent></Card>
         <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Aprobados</p><p className="text-xl font-bold text-green-600">{formatCurrency(totals.approved)}</p></CardContent></Card>
       </div>

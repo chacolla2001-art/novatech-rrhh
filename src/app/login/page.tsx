@@ -31,15 +31,15 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-violet-50 via-white to-indigo-50">
+    <div className="min-h-screen flex items-center justify-center bg-brand-50">
       <div className="w-full max-w-md px-4">
         <div className="flex justify-center mb-8">
           <div className="flex items-center gap-3">
-            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-violet-600 shadow-lg">
+            <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-brand-600 shadow-lg">
               <HiOutlineUserGroup className="h-7 w-7 text-white" />
             </div>
             <div>
-              <h1 className="text-2xl font-bold text-violet-700">NovaTech</h1>
+              <h1 className="text-2xl font-bold text-brand-700">NovaTech</h1>
               <p className="text-xs text-muted-foreground">Recursos Humanos</p>
             </div>
           </div>
@@ -88,11 +88,11 @@ export default function LoginPage() {
               </Button>
             </form>
 
-            <div className="mt-6 p-3 rounded-lg bg-violet-50 text-sm">
-              <p className="font-medium text-violet-700 mb-1">Cuentas de demostración:</p>
-              <p className="text-violet-600">Admin: admin@novatech.bo / admin123</p>
-              <p className="text-violet-600">RRHH: rrhh@novatech.bo / rrhh123</p>
-              <p className="text-violet-600">Empleado: empleado@novatech.bo / emp123</p>
+            <div className="mt-6 p-3 rounded-lg bg-brand-50 text-sm">
+              <p className="font-medium text-brand-700 mb-1">Cuentas de demostración:</p>
+              <p className="text-brand-600">Admin: admin@novatech.bo / admin123</p>
+              <p className="text-brand-600">RRHH: rrhh@novatech.bo / rrhh123</p>
+              <p className="text-brand-600">Empleado: empleado@novatech.bo / emp123</p>
             </div>
           </CardContent>
         </Card>

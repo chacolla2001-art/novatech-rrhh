@@ -35,7 +35,7 @@ export default async function PlanillaPage({ searchParams }: { searchParams: { m
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineBanknotes className="h-7 w-7 text-violet-600" /> Planilla de Sueldos</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineBanknotes className="h-7 w-7 text-brand-600" /> Planilla de Sueldos</h1>
           <p className="text-muted-foreground">Periodo: {currentMonth}/{currentYear}</p>
         </div>
         <div className="flex gap-2">
@@ -47,7 +47,7 @@ export default async function PlanillaPage({ searchParams }: { searchParams: { m
 
       {/* Summary Cards */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Salario Base Total</p><p className="text-xl font-bold text-violet-600">{formatCurrency(totals.baseSalary)}</p></CardContent></Card>
+        <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Salario Base Total</p><p className="text-xl font-bold text-brand-600">{formatCurrency(totals.baseSalary)}</p></CardContent></Card>
         <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Horas Extra + Bonos</p><p className="text-xl font-bold text-green-600">{formatCurrency(totals.overtime + totals.bonuses)}</p></CardContent></Card>
         <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Descuentos Totales</p><p className="text-xl font-bold text-red-600">{formatCurrency(totals.deductions + totals.tax + totals.afp + totals.healthIns)}</p></CardContent></Card>
         <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Líquido Pagable</p><p className="text-xl font-bold text-emerald-600">{formatCurrency(totals.netSalary)}</p></CardContent></Card>

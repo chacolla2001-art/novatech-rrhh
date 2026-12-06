@@ -16,7 +16,7 @@ const attendanceData = [
 ];
 
 const departmentData = [
-  { name: "Tecnología", empleados: 25, color: "#7c3aed" },
+  { name: "Tecnología", empleados: 25, color: "#1F5F8B" },
   { name: "Ventas", empleados: 18, color: "#2563eb" },
   { name: "RRHH", empleados: 8, color: "#059669" },
   { name: "Marketing", empleados: 12, color: "#d97706" },
@@ -42,7 +42,7 @@ const payrollTrend = [
   { month: "Jun", total: 320000, bonos: 14000 },
 ];
 
-const COLORS = ["#7c3aed", "#2563eb", "#059669", "#d97706", "#dc2626", "#0891b2"];
+const COLORS = ["#1F5F8B", "#2563eb", "#059669", "#d97706", "#dc2626", "#0891b2"];
 
 export default function DashboardCharts() {
   return (
@@ -51,7 +51,7 @@ export default function DashboardCharts() {
       <Card>
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-lg">
-            <HiOutlineChartBar className="h-5 w-5 text-violet-600" />
+            <HiOutlineChartBar className="h-5 w-5 text-brand-600" />
             Asistencia Semanal
           </CardTitle>
         </CardHeader>
@@ -63,7 +63,7 @@ export default function DashboardCharts() {
               <YAxis />
               <Tooltip />
               <Legend />
-              <Bar dataKey="presentes" fill="#7c3aed" name="Presentes" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="presentes" fill="#1F5F8B" name="Presentes" radius={[4, 4, 0, 0]} />
               <Bar dataKey="tardanzas" fill="#f59e0b" name="Tardanzas" radius={[4, 4, 0, 0]} />
               <Bar dataKey="ausentes" fill="#ef4444" name="Ausentes" radius={[4, 4, 0, 0]} />
             </BarChart>
@@ -75,7 +75,7 @@ export default function DashboardCharts() {
       <Card>
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-lg">
-            <HiOutlineUserGroup className="h-5 w-5 text-violet-600" />
+            <HiOutlineUserGroup className="h-5 w-5 text-brand-600" />
             Distribución por Departamento
           </CardTitle>
         </CardHeader>
@@ -106,7 +106,7 @@ export default function DashboardCharts() {
               <YAxis />
               <Tooltip />
               <Legend />
-              <Line type="monotone" dataKey="contrataciones" stroke="#7c3aed" strokeWidth={2} name="Contrataciones" />
+              <Line type="monotone" dataKey="contrataciones" stroke="#1F5F8B" strokeWidth={2} name="Contrataciones" />
               <Line type="monotone" dataKey="salidas" stroke="#ef4444" strokeWidth={2} name="Salidas" />
             </LineChart>
           </ResponsiveContainer>
@@ -126,7 +126,7 @@ export default function DashboardCharts() {
               <YAxis />
               <Tooltip formatter={(value: any) => `Bs. ${Number(value).toLocaleString()}`} />
               <Legend />
-              <Area type="monotone" dataKey="total" stackId="1" stroke="#7c3aed" fill="#7c3aed" fillOpacity={0.3} name="Total Planilla" />
+              <Area type="monotone" dataKey="total" stackId="1" stroke="#1F5F8B" fill="#1F5F8B" fillOpacity={0.3} name="Total Planilla" />
               <Area type="monotone" dataKey="bonos" stackId="2" stroke="#059669" fill="#059669" fillOpacity={0.3} name="Bonos" />
             </AreaChart>
           </ResponsiveContainer>

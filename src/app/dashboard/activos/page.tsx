@@ -18,14 +18,14 @@ export default async function ActivosPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineCpuChip className="h-7 w-7 text-violet-600" /> Activos de la Empresa</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineCpuChip className="h-7 w-7 text-brand-600" /> Activos de la Empresa</h1>
           <p className="text-muted-foreground">Control de equipos y activos asignados</p>
         </div>
         <Button><HiOutlinePlus className="h-4 w-4 mr-2" /> Nuevo Activo</Button>
       </div>
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-violet-600">{assets.length}</p><p className="text-xs text-muted-foreground">Total Activos</p></CardContent></Card>
+        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-brand-600">{assets.length}</p><p className="text-xs text-muted-foreground">Total Activos</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-blue-600">{assets.filter((a) => a.assignedTo).length}</p><p className="text-xs text-muted-foreground">Asignados</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-green-600">{assets.filter((a) => a.condition === "BUENO").length}</p><p className="text-xs text-muted-foreground">Buen Estado</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-emerald-600">{formatCurrency(assets.reduce((s, a) => s + (a.value || 0), 0))}</p><p className="text-xs text-muted-foreground">Valor Total</p></CardContent></Card>

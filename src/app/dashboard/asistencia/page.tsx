@@ -32,7 +32,7 @@ export default async function AsistenciaPage({ searchParams }: { searchParams: {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineClock className="h-7 w-7 text-violet-600" /> Asistencia</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineClock className="h-7 w-7 text-brand-600" /> Asistencia</h1>
           <p className="text-muted-foreground">Control de asistencia diaria</p>
         </div>
         <div className="flex gap-2">
@@ -43,7 +43,7 @@ export default async function AsistenciaPage({ searchParams }: { searchParams: {
 
       {/* Stats */}
       <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
-        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-violet-600">{totalEmployees}</p><p className="text-xs text-muted-foreground">Total</p></CardContent></Card>
+        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-brand-600">{totalEmployees}</p><p className="text-xs text-muted-foreground">Total</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-green-600">{present}</p><p className="text-xs text-muted-foreground">Presentes</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-yellow-600">{late}</p><p className="text-xs text-muted-foreground">Tardanzas</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-red-600">{absent}</p><p className="text-xs text-muted-foreground">Ausentes</p></CardContent></Card>

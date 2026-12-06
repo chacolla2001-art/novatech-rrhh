@@ -5,7 +5,7 @@ const Badge = React.forwardRef<HTMLDivElement, React.HTMLAttributes<HTMLDivEleme
   variant?: "default" | "secondary" | "destructive" | "outline" | "success" | "warning";
 }>(({ className, variant = "default", ...props }, ref) => {
   const variants: Record<string, string> = {
-    default: "bg-violet-600 text-white hover:bg-violet-700",
+    default: "bg-brand-600 text-white hover:bg-brand-700",
     secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
     destructive: "bg-red-600 text-white hover:bg-red-700",
     outline: "text-foreground border",

@@ -52,7 +52,7 @@ export default async function EmpleadoDetailPage({ params }: { params: { id: str
         <CardContent className="p-6">
           <div className="flex flex-col md:flex-row gap-6">
             <Avatar className="h-24 w-24">
-              <AvatarFallback className="text-2xl bg-violet-100 text-violet-700">{getInitials(`${employee.firstName} ${employee.lastName}`)}</AvatarFallback>
+              <AvatarFallback className="text-2xl bg-brand-100 text-brand-700">{getInitials(`${employee.firstName} ${employee.lastName}`)}</AvatarFallback>
             </Avatar>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 flex-1">
               <div><p className="text-xs text-muted-foreground">Código</p><p className="font-mono font-medium">{employee.employeeCode}</p></div>
@@ -61,7 +61,7 @@ export default async function EmpleadoDetailPage({ params }: { params: { id: str
               <div><p className="text-xs text-muted-foreground">Estado</p><Badge variant={employee.isActive ? "success" : "destructive"}>{employee.isActive ? "Activo" : "Inactivo"}</Badge></div>
               <div><p className="text-xs text-muted-foreground">Fecha Ingreso</p><p className="font-medium">{formatDate(employee.hireDate)}</p></div>
               <div><p className="text-xs text-muted-foreground">Contrato</p><Badge variant="outline">{employee.contractType.replace("_", " ")}</Badge></div>
-              <div><p className="text-xs text-muted-foreground">Salario</p><p className="font-bold text-violet-600">{formatCurrency(employee.salary)}</p></div>
+              <div><p className="text-xs text-muted-foreground">Salario</p><p className="font-bold text-brand-600">{formatCurrency(employee.salary)}</p></div>
               <div><p className="text-xs text-muted-foreground">Edad</p><p className="font-medium">{employee.birthDate ? `${calculateAge(employee.birthDate)} años` : "—"}</p></div>
             </div>
           </div>

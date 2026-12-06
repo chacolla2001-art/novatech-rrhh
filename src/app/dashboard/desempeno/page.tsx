@@ -28,7 +28,7 @@ export default async function DesempenoPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineChartBar className="h-7 w-7 text-violet-600" /> Evaluación de Desempeño</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineChartBar className="h-7 w-7 text-brand-600" /> Evaluación de Desempeño</h1>
           <p className="text-muted-foreground">Evaluaciones, metas y KPIs del personal</p>
         </div>
         <div className="flex gap-2">
@@ -38,7 +38,7 @@ export default async function DesempenoPage() {
       </div>
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-violet-600">{reviews.length}</p><p className="text-xs text-muted-foreground">Evaluaciones</p></CardContent></Card>
+        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-brand-600">{reviews.length}</p><p className="text-xs text-muted-foreground">Evaluaciones</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-yellow-600 flex items-center justify-center gap-1"><HiOutlineStar className="h-5 w-5" /> {avgRating}</p><p className="text-xs text-muted-foreground">Promedio</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-blue-600">{goals.length}</p><p className="text-xs text-muted-foreground">Metas Activas</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-green-600">{completedGoals}</p><p className="text-xs text-muted-foreground">Metas Cumplidas</p></CardContent></Card>
@@ -47,7 +47,7 @@ export default async function DesempenoPage() {
       <div className="grid gap-6 lg:grid-cols-2">
         {/* Reviews */}
         <Card>
-          <CardHeader><CardTitle className="text-lg flex items-center gap-2"><HiOutlineTrophy className="h-5 w-5 text-violet-600" /> Últimas Evaluaciones</CardTitle></CardHeader>
+          <CardHeader><CardTitle className="text-lg flex items-center gap-2"><HiOutlineTrophy className="h-5 w-5 text-brand-600" /> Últimas Evaluaciones</CardTitle></CardHeader>
           <CardContent className="space-y-4">
             {reviews.map((r) => (
               <div key={r.id} className="border-b pb-3 last:border-0">
@@ -72,7 +72,7 @@ export default async function DesempenoPage() {
 
         {/* Goals */}
         <Card>
-          <CardHeader><CardTitle className="text-lg flex items-center gap-2"><HiOutlineFlag className="h-5 w-5 text-violet-600" /> Metas y Objetivos (KPIs)</CardTitle></CardHeader>
+          <CardHeader><CardTitle className="text-lg flex items-center gap-2"><HiOutlineFlag className="h-5 w-5 text-brand-600" /> Metas y Objetivos (KPIs)</CardTitle></CardHeader>
           <CardContent className="space-y-4">
             {goals.map((g) => (
               <div key={g.id} className="border-b pb-3 last:border-0">

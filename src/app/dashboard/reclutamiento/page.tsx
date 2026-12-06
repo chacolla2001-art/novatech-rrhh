@@ -24,7 +24,7 @@ export default async function ReclutamientoPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineUserPlus className="h-7 w-7 text-violet-600" /> Reclutamiento</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineUserPlus className="h-7 w-7 text-brand-600" /> Reclutamiento</h1>
           <p className="text-muted-foreground">Gestión de vacantes y candidatos</p>
         </div>
         <Button><HiOutlinePlus className="h-4 w-4 mr-2" /> Nueva Vacante</Button>
@@ -32,7 +32,7 @@ export default async function ReclutamientoPage() {
 
       {/* Pipeline Overview */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-violet-600">{jobs.filter((j) => j.status === "ABIERTA").length}</p><p className="text-xs text-muted-foreground">Vacantes Abiertas</p></CardContent></Card>
+        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-brand-600">{jobs.filter((j) => j.status === "ABIERTA").length}</p><p className="text-xs text-muted-foreground">Vacantes Abiertas</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-blue-600">{jobs.reduce((sum, j) => sum + j.applicants.length, 0)}</p><p className="text-xs text-muted-foreground">Total Postulantes</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-yellow-600">{applicantStats.find((s) => s.status === "ENTREVISTA")?._count || 0}</p><p className="text-xs text-muted-foreground">En Entrevista</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-green-600">{applicantStats.find((s) => s.status === "CONTRATADO")?._count || 0}</p><p className="text-xs text-muted-foreground">Contratados</p></CardContent></Card>
@@ -44,7 +44,7 @@ export default async function ReclutamientoPage() {
           <Card key={job.id} className="hover:shadow-md transition-shadow">
             <CardHeader className="pb-3">
               <div className="flex items-center justify-between">
-                <CardTitle className="text-lg flex items-center gap-2"><HiOutlineBriefcase className="h-5 w-5 text-violet-600" /> {job.title}</CardTitle>
+                <CardTitle className="text-lg flex items-center gap-2"><HiOutlineBriefcase className="h-5 w-5 text-brand-600" /> {job.title}</CardTitle>
                 <Badge variant={statusColors[job.status]}>{job.status.replace("_", " ")}</Badge>
               </div>
             </CardHeader>
@@ -53,7 +53,7 @@ export default async function ReclutamientoPage() {
               <div className="grid grid-cols-2 gap-2 text-sm mb-3">
                 <div><span className="text-muted-foreground">Ubicación:</span> <span className="font-medium">{job.location || "La Paz"}</span></div>
                 <div><span className="text-muted-foreground">Salario:</span> <span className="font-medium">{job.salaryMin && job.salaryMax ? `${formatCurrency(job.salaryMin)} - ${formatCurrency(job.salaryMax)}` : "A convenir"}</span></div>
-                <div><span className="text-muted-foreground">Postulantes:</span> <span className="font-bold text-violet-600">{job.applicants.length}</span></div>
+                <div><span className="text-muted-foreground">Postulantes:</span> <span className="font-bold text-brand-600">{job.applicants.length}</span></div>
                 <div><span className="text-muted-foreground">Cierre:</span> <span className="font-medium">{job.closingDate ? formatDate(job.closingDate) : "Sin fecha"}</span></div>
               </div>
 
@@ -63,7 +63,7 @@ export default async function ReclutamientoPage() {
                   const count = job.applicants.filter((a) => a.status === status).length;
                   return (
                     <div key={status} className="flex-1 text-center">
-                      <div className={`h-2 rounded-full ${count > 0 ? "bg-violet-600" : "bg-gray-200"}`} />
+                      <div className={`h-2 rounded-full ${count > 0 ? "bg-brand-600" : "bg-gray-200"}`} />
                       <p className="text-[10px] text-muted-foreground mt-1">{count}</p>
                     </div>
                   );

@@ -16,7 +16,7 @@ export default async function AnunciosPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineMegaphone className="h-7 w-7 text-violet-600" /> Anuncios</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineMegaphone className="h-7 w-7 text-brand-600" /> Anuncios</h1>
           <p className="text-muted-foreground">Comunicaciones internas de la empresa</p>
         </div>
         <Button><HiOutlinePlus className="h-4 w-4 mr-2" /> Nuevo Anuncio</Button>

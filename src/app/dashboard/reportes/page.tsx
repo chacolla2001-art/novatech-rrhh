@@ -24,7 +24,7 @@ export default async function ReportesPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineChartBar className="h-7 w-7 text-violet-600" /> Reportes y Analíticas</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineChartBar className="h-7 w-7 text-brand-600" /> Reportes y Analíticas</h1>
           <p className="text-muted-foreground">Estadísticas generales del capital humano</p>
         </div>
         <Button variant="outline"><HiOutlineArrowDownTray className="h-4 w-4 mr-2" /> Exportar Reporte</Button>
@@ -32,7 +32,7 @@ export default async function ReportesPage() {
 
       {/* KPIs */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground flex items-center gap-1"><HiOutlineUserGroup className="h-3 w-3" /> Total Empleados</p><p className="text-2xl font-bold text-violet-600">{data.employees.length}</p></CardContent></Card>
+        <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground flex items-center gap-1"><HiOutlineUserGroup className="h-3 w-3" /> Total Empleados</p><p className="text-2xl font-bold text-brand-600">{data.employees.length}</p></CardContent></Card>
         <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground flex items-center gap-1"><HiOutlineBanknotes className="h-3 w-3" /> Salario Promedio</p><p className="text-2xl font-bold text-blue-600">{formatCurrency(data.payrollTotals._avg.salary || 0)}</p></CardContent></Card>
         <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Salario Mínimo</p><p className="text-2xl font-bold text-orange-600">{formatCurrency(data.payrollTotals._min.salary || 0)}</p></CardContent></Card>
         <Card><CardContent className="p-4"><p className="text-xs text-muted-foreground">Salario Máximo</p><p className="text-2xl font-bold text-green-600">{formatCurrency(data.payrollTotals._max.salary || 0)}</p></CardContent></Card>
@@ -49,7 +49,7 @@ export default async function ReportesPage() {
                   <span className="text-sm">{g.gender || "No especificado"}</span>
                   <div className="flex items-center gap-2">
                     <div className="w-32 h-2 bg-gray-200 rounded-full overflow-hidden">
-                      <div className="h-full bg-violet-600 rounded-full" style={{ width: `${(g._count / data.employees.length) * 100}%` }} />
+                      <div className="h-full bg-brand-600 rounded-full" style={{ width: `${(g._count / data.employees.length) * 100}%` }} />
                     </div>
                     <span className="text-sm font-medium">{g._count} ({((g._count / data.employees.length) * 100).toFixed(0)}%)</span>
                   </div>
@@ -84,7 +84,7 @@ export default async function ReportesPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               {data.departments.map((dept) => (
                 <div key={dept.id} className="p-3 rounded-lg bg-gray-50 dark:bg-gray-800 text-center">
-                  <p className="text-2xl font-bold text-violet-600">{dept.employees.length}</p>
+                  <p className="text-2xl font-bold text-brand-600">{dept.employees.length}</p>
                   <p className="text-sm text-muted-foreground">{dept.name}</p>
                 </div>
               ))}

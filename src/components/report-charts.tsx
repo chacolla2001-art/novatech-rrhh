@@ -22,7 +22,7 @@ const turnoverData = [
 ];
 
 const ageDistribution = [
-  { name: "18-25", value: 10, color: "#7c3aed" },
+  { name: "18-25", value: 10, color: "#1F5F8B" },
   { name: "26-35", value: 35, color: "#2563eb" },
   { name: "36-45", value: 25, color: "#059669" },
   { name: "46-55", value: 15, color: "#d97706" },
@@ -41,7 +41,7 @@ export default function ReportCharts() {
               <XAxis dataKey="range" />
               <YAxis />
               <Tooltip />
-              <Bar dataKey="count" fill="#7c3aed" name="Empleados" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="count" fill="#1F5F8B" name="Empleados" radius={[4, 4, 0, 0]} />
             </BarChart>
           </ResponsiveContainer>
         </CardContent>

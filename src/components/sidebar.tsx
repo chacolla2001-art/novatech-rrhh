@@ -54,11 +54,11 @@ export default function Sidebar() {
       <div className="flex grow flex-col gap-y-5 overflow-y-auto border-r bg-white dark:bg-gray-950 px-4 pb-4">
         {/* Logo */}
         <div className="flex h-16 items-center gap-2 border-b px-2">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-violet-600">
+          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-600">
             <HiOutlineUserGroup className="h-5 w-5 text-white" />
           </div>
           <div>
-            <h1 className="text-lg font-bold text-violet-700">NovaTech</h1>
+            <h1 className="text-lg font-bold text-brand-700">NovaTech</h1>
             <p className="text-[10px] text-muted-foreground -mt-1">Recursos Humanos</p>
           </div>
         </div>
@@ -75,11 +75,11 @@ export default function Sidebar() {
                     className={cn(
                       "flex items-center gap-x-3 rounded-md px-3 py-2 text-sm font-medium transition-colors",
                       isActive
-                        ? "bg-violet-50 text-violet-700 dark:bg-violet-950 dark:text-violet-300"
+                        ? "bg-brand-50 text-brand-700 dark:bg-brand-950 dark:text-brand-300"
                         : "text-gray-600 hover:bg-gray-50 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-900"
                     )}
                   >
-                    <item.icon className={cn("h-5 w-5 shrink-0", isActive ? "text-violet-600" : "text-gray-400")} />
+                    <item.icon className={cn("h-5 w-5 shrink-0", isActive ? "text-brand-600" : "text-gray-400")} />
                     {item.name}
                   </Link>
                 </li>

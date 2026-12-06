@@ -44,7 +44,7 @@ export default function NuevoEmpleadoPage() {
       <div className="flex items-center gap-4">
         <Link href="/dashboard/empleados"><Button variant="ghost" size="icon"><HiOutlineArrowLeft className="h-5 w-5" /></Button></Link>
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineUserPlus className="h-7 w-7 text-violet-600" /> Nuevo Empleado</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineUserPlus className="h-7 w-7 text-brand-600" /> Nuevo Empleado</h1>
           <p className="text-muted-foreground">Complete el formulario para registrar un nuevo empleado</p>
         </div>
       </div>

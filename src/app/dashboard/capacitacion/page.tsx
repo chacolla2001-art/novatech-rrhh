@@ -23,14 +23,14 @@ export default async function CapacitacionPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineAcademicCap className="h-7 w-7 text-violet-600" /> Capacitación</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineAcademicCap className="h-7 w-7 text-brand-600" /> Capacitación</h1>
           <p className="text-muted-foreground">Programas de formación y desarrollo</p>
         </div>
         <Button><HiOutlinePlus className="h-4 w-4 mr-2" /> Nuevo Programa</Button>
       </div>
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-violet-600">{trainings.length}</p><p className="text-xs text-muted-foreground">Programas</p></CardContent></Card>
+        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-brand-600">{trainings.length}</p><p className="text-xs text-muted-foreground">Programas</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-blue-600">{inProgressCount}</p><p className="text-xs text-muted-foreground">En Curso</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-green-600">{completedCount}</p><p className="text-xs text-muted-foreground">Completados</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-yellow-600">{trainings.reduce((sum, t) => sum + t.enrollments.length, 0)}</p><p className="text-xs text-muted-foreground">Inscripciones</p></CardContent></Card>

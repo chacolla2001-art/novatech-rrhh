@@ -35,7 +35,7 @@ export default async function EmpleadosPage({ searchParams }: { searchParams: { 
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-2xl font-bold flex items-center gap-2">
-            <HiOutlineUserGroup className="h-7 w-7 text-violet-600" />
+            <HiOutlineUserGroup className="h-7 w-7 text-brand-600" />
             Empleados
           </h1>
           <p className="text-muted-foreground">Gestión del directorio de empleados</p>
@@ -52,7 +52,7 @@ export default async function EmpleadosPage({ searchParams }: { searchParams: { 
 
       {/* Quick Stats */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-violet-600">{totalActive + totalInactive}</p><p className="text-xs text-muted-foreground">Total</p></CardContent></Card>
+        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-brand-600">{totalActive + totalInactive}</p><p className="text-xs text-muted-foreground">Total</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-green-600">{totalActive}</p><p className="text-xs text-muted-foreground">Activos</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-red-600">{totalInactive}</p><p className="text-xs text-muted-foreground">Inactivos</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-blue-600">{departments.length}</p><p className="text-xs text-muted-foreground">Departamentos</p></CardContent></Card>

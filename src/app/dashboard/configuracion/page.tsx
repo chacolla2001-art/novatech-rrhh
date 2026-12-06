@@ -22,7 +22,7 @@ export default async function ConfiguracionPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineCog6Tooth className="h-7 w-7 text-violet-600" /> Configuración</h1>
+        <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineCog6Tooth className="h-7 w-7 text-brand-600" /> Configuración</h1>
         <p className="text-muted-foreground">Configuración general del sistema</p>
       </div>
 
@@ -121,7 +121,7 @@ export default async function ConfiguracionPage() {
                   <span className="text-sm">{item}</span>
                   <label className="relative inline-flex items-center cursor-pointer">
                     <input type="checkbox" defaultChecked className="sr-only peer" />
-                    <div className="w-9 h-5 bg-gray-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:bg-violet-600 after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all" />
+                    <div className="w-9 h-5 bg-gray-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:bg-brand-600 after:content-[''] after:absolute after:top-0.5 after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all" />
                   </label>
                 </div>
               ))}

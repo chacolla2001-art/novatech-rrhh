@@ -41,7 +41,7 @@ export default async function DashboardPage() {
   const stats = await getStats();
 
   const statCards = [
-    { title: "Total Empleados", value: stats.employeeCount, icon: HiOutlineUserGroup, color: "text-violet-600", bg: "bg-violet-50", change: "+3 este mes" },
+    { title: "Total Empleados", value: stats.employeeCount, icon: HiOutlineUserGroup, color: "text-brand-600", bg: "bg-brand-50", change: "+3 este mes" },
     { title: "Departamentos", value: stats.departmentCount, icon: HiOutlineBuildingOffice, color: "text-blue-600", bg: "bg-blue-50", change: "Activos" },
     { title: "Asistencia Hoy", value: stats.attendanceToday, icon: HiOutlineClock, color: "text-green-600", bg: "bg-green-50", change: `de ${stats.employeeCount}` },
     { title: "Permisos Pendientes", value: stats.pendingLeaves, icon: HiOutlineCalendarDays, color: "text-orange-600", bg: "bg-orange-50", change: "Por aprobar" },
@@ -84,7 +84,7 @@ export default async function DashboardPage() {
         <Card>
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg">
-              <HiOutlineUserPlus className="h-5 w-5 text-violet-600" />
+              <HiOutlineUserPlus className="h-5 w-5 text-brand-600" />
               Contrataciones Recientes
             </CardTitle>
           </CardHeader>
@@ -112,7 +112,7 @@ export default async function DashboardPage() {
         <Card>
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg">
-              <HiOutlineDocumentText className="h-5 w-5 text-violet-600" />
+              <HiOutlineDocumentText className="h-5 w-5 text-brand-600" />
               Anuncios Recientes
             </CardTitle>
           </CardHeader>

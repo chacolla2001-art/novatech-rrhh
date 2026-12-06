@@ -29,14 +29,14 @@ export default async function PermisosPage({ searchParams }: { searchParams: { s
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineCalendarDays className="h-7 w-7 text-violet-600" /> Permisos y Vacaciones</h1>
+          <h1 className="text-2xl font-bold flex items-center gap-2"><HiOutlineCalendarDays className="h-7 w-7 text-brand-600" /> Permisos y Vacaciones</h1>
           <p className="text-muted-foreground">Gestión de solicitudes de permisos</p>
         </div>
         <Button><HiOutlinePlus className="h-4 w-4 mr-2" /> Nueva Solicitud</Button>
       </div>
 
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-violet-600">{leaves.length}</p><p className="text-xs text-muted-foreground">Total</p></CardContent></Card>
+        <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-brand-600">{leaves.length}</p><p className="text-xs text-muted-foreground">Total</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-yellow-600">{stats[0]}</p><p className="text-xs text-muted-foreground">Pendientes</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-green-600">{stats[1]}</p><p className="text-xs text-muted-foreground">Aprobadas</p></CardContent></Card>
         <Card><CardContent className="p-4 text-center"><p className="text-2xl font-bold text-red-600">{stats[2]}</p><p className="text-xs text-muted-foreground">Rechazadas</p></CardContent></Card>
