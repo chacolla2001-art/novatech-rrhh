@@ -1,5 +1,6 @@
 // el módulo programa una limpieza periódica: se carga con el reloj ya simulado
 jest.useFakeTimers();
+// eslint-disable-next-line @typescript-eslint/no-require-imports
 const { checkRateLimit } = require('./rate-limit') as typeof import('./rate-limit');
 
 export {};
